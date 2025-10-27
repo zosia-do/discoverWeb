@@ -1,0 +1,38 @@
+body {
+    background-color: lightskyblue;
+    color: blue;
+}
+
+h2{
+    background-color: azure;
+    /*padding-top: 1em;
+    padding-left: 1em;
+    padding-bottom: 1em;*/
+    padding: 1em;
+    margin: 1em;
+}
+
+img {
+    width:40%;
+}
+
+#thisParticularLi{
+    text-decoration:underline;
+}
+
+#container {
+    background-color: rgb(34, 132, 64);
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+
+.box {
+    width: 150px;
+    height: 150px;
+    background-color: rgb(27, 82, 60);
+    border: solid 3px rgb(177, 225, 194);
+
+}
